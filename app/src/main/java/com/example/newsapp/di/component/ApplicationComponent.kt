@@ -7,4 +7,5 @@ import javax.inject.Singleton
 @Component(modules=[ApplicationModule::class])
 @Singleton
 interface ApplicationComponent{
+
 }
