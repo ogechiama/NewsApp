@@ -1,5 +1,6 @@
 package com.example.newsapp.di.component
 
+import com.example.newsapp.MyApplication
 import com.example.newsapp.di.module.ApplicationModule
 import dagger.Component
 import javax.inject.Singleton
@@ -8,4 +9,5 @@ import javax.inject.Singleton
 @Singleton
 interface ApplicationComponent{
 
+    fun inject(application: MyApplication)
 }
